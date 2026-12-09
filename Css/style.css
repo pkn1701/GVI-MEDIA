@@ -1,0 +1,10 @@
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 80px; /* stops a fixed navbar from covering the title */
+}
+body{
+    background-color: #dad8d8;
+}
